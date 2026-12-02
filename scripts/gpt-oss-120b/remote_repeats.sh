@@ -85,7 +85,7 @@ start_serve() {
   log "serve len=$len tp=$TP kv=bfloat16 prefix-cache off"
   sudo docker run -d --name vllm-bench --gpus all --ipc=host --shm-size 16g \
     -e VLLM_USE_FLASHINFER_SAMPLER=0 \
-    -p 8000:8000 \
+    -p 127.0.0.1:8000:8000 \
     -v "$MODEL_DIR:/model:ro" \
     -v "$HOME/.cache/huggingface:/root/.cache/huggingface:ro" \
     "$VLLM_IMAGE" \
@@ -272,5 +272,6 @@ PY
 
 rm -f "$OUTDIR"/*fail.log
 echo ok >"$OUTDIR/DONE"
+sudo docker logs vllm-bench > "$OUTDIR/vllm-serve.log" 2>&1 || true
 sudo docker rm -f vllm-bench >/dev/null 2>&1 || true
 log "DONE $OUTDIR"

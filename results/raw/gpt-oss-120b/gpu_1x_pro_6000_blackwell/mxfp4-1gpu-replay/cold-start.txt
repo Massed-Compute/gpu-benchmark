@@ -1,0 +1,1 @@
+cold_start_seconds 91 (docker run to /v1/models ready; weights already on local disk; image already pulled)

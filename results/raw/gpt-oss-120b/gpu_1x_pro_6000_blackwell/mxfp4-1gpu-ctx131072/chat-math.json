@@ -1,0 +1,43 @@
+{
+ "id": "chatcmpl-a30b5f01e4166a9f",
+ "object": "chat.completion",
+ "created": 1796223561,
+ "model": "openai/gpt-oss-120b",
+ "choices": [
+  {
+   "index": 0,
+   "message": {
+    "role": "assistant",
+    "content": null,
+    "refusal": null,
+    "annotations": null,
+    "audio": null,
+    "function_call": null,
+    "reasoning": "We need to compute cost per token. GPU rent $2.19 per hour. It serves 1450 output tokens per second. So tokens per hour = 1450 tokens/s * 3600 s = 1450*3600.\n\nCompute: 1450*3600 = 1450*36*100 = (1450*36)*100. 1450*36 = 1450*30 + 1450*6 = 43500 + 8700 = 52200. Then *100 = 5,220,000 tokens per hour.\n\nCost per token = $2.19 / 5,220,000 tokens = ?\n\nCompute: 2.19 / 5,220,000 = ?\n\nFirst compute per million tokens cost: cost per token * 1,000,000 = (2.19 / 5,220,000) * 1,000,000 = 2.19 * 1,000,000 / 5,220,000 = 2.19 * (1,000,000 / 5,220,000).\n\nSimplify fraction: 1,000,000 / 5,220,000 = divide numerator and denominator by 100,000 => 10 / 52.2 = ?\n\n10 / 52.2 = compute: 52.2 goes into 10 => 0.19157 approx. Let's compute precisely: 10 / 52.2 = (1000 / 5220) = simplify dividing by 10 => 100 / 522 = approx 0.191570. Indeed.\n\nNow multiply by 2.19: 2.19 * 0.19157 = ?\n\nCompute: 0.19157 * 2 = 0.38314; 0.19157 * 0.19 = 0.0363983 (since 0.19157*0.1=0.019157, *0.09=0.0172413, sum =0.0363983). Add to 0.38314 gives 0.4195383. Approx.\n\nLet's compute more accurately using rational method: cost per million tokens = 2.19 * 1,000,000 / 5,220,000.\n\nSimplify fraction: divide numerator and denominator by 100,000 => 2.19 * 10 / 52.2 = (2.19 *10) / 52.2 = 21.9 / 52.2.\n\n21.9 / 52.2 equals? 52.2 * 0.4 = 20.88, remainder 1.02. Additional 0.0195 (since 52.2*0.0195=1.019). So total 0.4195. Good.\n\nCompute exactly: 21.9 / 52.2.\n\nMultiply numerator and denominator by 10 to avoid decimal: 219 / 522. Reduce? Both divisible by 3: 219/3=73, 522/3=174 => 73/174. Reduce further? gcd 73 and 174? 73 is prime, 174/73 \u2248 2.38 not integer, so final fraction 73/174.\n\nThus cost per million tokens = 73/174 dollars = ?\n\nCompute decimal: 73 \u00f7 174. 174*0.4=69.6 remainder 3.4. 3.4/174=0.019540. So 0.419540... Let's compute long division.\n\n174 goes into 730 (since 73.0) 4 times => 4*174=696 remainder 34. Bring down 0 => 340. 174*1=174 remainder 166. Bring down 0 => 1660. 174*9"
+   },
+   "logprobs": null,
+   "finish_reason": "length",
+   "stop_reason": null,
+   "token_ids": null,
+   "routed_experts": null
+  }
+ ],
+ "service_tier": null,
+ "system_fingerprint": "vllm-0.32.0-4954ee48",
+ "usage": {
+  "prompt_tokens": 106,
+  "total_tokens": 906,
+  "completion_tokens": 800,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": {
+   "reasoning_tokens": 797
+  }
+ },
+ "prompt_logprobs": null,
+ "prompt_token_ids": null,
+ "prompt_text": null,
+ "kv_transfer_params": null,
+ "ec_transfer_params": null,
+ "metrics": null,
+ "_client_seconds": 4.5
+}

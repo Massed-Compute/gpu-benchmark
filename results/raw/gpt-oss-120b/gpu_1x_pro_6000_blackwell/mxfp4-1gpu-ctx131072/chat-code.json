@@ -1,0 +1,43 @@
+{
+ "id": "chatcmpl-be7c7850b1491916",
+ "object": "chat.completion",
+ "created": 1796223565,
+ "model": "openai/gpt-oss-120b",
+ "choices": [
+  {
+   "index": 0,
+   "message": {
+    "role": "assistant",
+    "content": "```python\ndef fib(n: int) -> int:\n    \"\"\"Return the n\u2011th Fibonacci number (0\u2011indexed) using an iterative loop.\"\"\"\n    if n < 0:\n        raise ValueError(\"n must be a non\u2011negative integer\")\n    a, b = 0, 1\n    for _ in range(n):\n        a, b = b, a + b\n    return a\n```\n\n*Explanation*  \n\n- `a` holds `F(k)` and `b` holds `F(k+1)` during the loop.  \n- Each iteration advances the pair, so after `n` iterations `a` equals `F(n)`.  \n- The function runs in **O(n)** time and **O(1)** space.  \n\n```python\n# quick sanity check\nfor i in range(10):\n    print(i, fib(i))\n# 0 0\n# 1 1\n# 2 1\n# 3 2\n# 4 3\n# 5 5\n# 6 8\n# 7 13\n# 8 21\n# 9 34\n```",
+    "refusal": null,
+    "annotations": null,
+    "audio": null,
+    "function_call": null,
+    "reasoning": "We need to write a Python function that returns the nth Fibonacci number iteratively, with a one-line docstring. Provide code, perhaps include type hinting. Provide explanation? The prompt says \"Write a Python function\". So answer with code block containing function. Provide one-line docstring. Iterate. Use fast O(n). Ensure the function handles n=0,1 etc. Provide clarifying comment maybe outside docstring. Provide testing snippet. Answer concise."
+   },
+   "logprobs": null,
+   "finish_reason": "stop",
+   "stop_reason": null,
+   "token_ids": null,
+   "routed_experts": null
+  }
+ ],
+ "service_tier": null,
+ "system_fingerprint": "vllm-0.32.0-4954ee48",
+ "usage": {
+  "prompt_tokens": 88,
+  "total_tokens": 431,
+  "completion_tokens": 343,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": {
+   "reasoning_tokens": 92
+  }
+ },
+ "prompt_logprobs": null,
+ "prompt_token_ids": null,
+ "prompt_text": null,
+ "kv_transfer_params": null,
+ "ec_transfer_params": null,
+ "metrics": null,
+ "_client_seconds": 1.85
+}
