@@ -15,6 +15,7 @@ This repository covers benchmarking LLM inference speeds on different GPUs, incl
 
 ### Newest
 
+- [Arete 27B](./arete-27b/arete-27b.md)
 - [Qwen3-235B-A22B-FP8 (4× Blackwell)](./qwen3-235b-a22b-fp8/qwen3-235b-a22b-fp8.md)
 - [MiniMax-M2.5 FP8 (4× Blackwell)](./minimax-m2.5-fp8/minimax-m2.5-fp8.md)
 - [MiniCPM-V-4.7-35B-A3B (Blackwell)](./minicpm-v-4.7-35b-a3b/minicpm-v-4.7-35b-a3b.md)
