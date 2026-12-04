@@ -1,5 +1,7 @@
 # gpt-oss-120b GPU Benchmark
 
+For the separate December 2 PRO 6000 Blackwell capture, repeated measurements and pinned setup, see [gpt-oss-120b on one PRO 6000](./pro-6000-blackwell.md). The A100 results below retain their original capture date and pricing.
+
 ### Last Edit Date:
 MC - 2026.11.17
 

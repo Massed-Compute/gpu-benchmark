@@ -15,6 +15,7 @@ This repository covers benchmarking LLM inference speeds on different GPUs, incl
 
 ### Newest
 
+- [gpt-oss-120b (PRO 6000 Blackwell, repeated capture)](./gpt-oss-120b/pro-6000-blackwell.md)
 - [gpt-oss-120b (A100)](./gpt-oss-120b/gpt-oss-120b.md)
 - [Ornith-1.5-9B (A6000)](./ornith-1.5-9b/ornith-1.5-9b.md)
 - [Arete 27B](./arete-27b/arete-27b.md)
