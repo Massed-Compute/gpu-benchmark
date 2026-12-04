@@ -1,7 +1,7 @@
 # Arete 27B GPU Benchmark
 
 ### Last Edit Date:
-MC - 2026.11.11
+MC - 2026.12.04
 
 ## Purpose
 Arete-27B is Nous Research's supervised fine-tune of Qwen3.8-27B (Apache-2.0, same 27B size, no architecture change). This page measures sustained vLLM output throughput on the exact BF16 weights, then what a more expensive card buys.
@@ -49,22 +49,42 @@ vllm — 754.1 output tok/s @ c32:
 ![gpu_1x_h100 vllm](./images/1xH100-vllm-showcase.png)
 
 ## Notes
-- Server banner on this harness is vLLM 0.27.1. The raw logs do not include an image digest.
+- Server banner on this harness is vLLM 0.27.1. The retained `vllm-serve.log` on each GPU records image digest `sha256:0a51ea5b4ae2dc5d81890e5173f54203d2a3ae0cfffe51b8fd2afd4391bfd967`.
 - Live `nvidia-smi` for the A100 sits next to the successful capture. The successful H100 and Blackwell directories do not. The only samples for those two cards are in the earlier directories whose summaries have empty results, taken while a server was up and before the retry that produced the numbers above.
 
 ## Conclusion
 Rent the A100 unless first-token wait is the constraint. The H100 is the faster card. Blackwell sits between them on speed and does not win on cost.
 
+<!-- benchmark-footer:start -->
+## Run this benchmark configuration
+
+**Model:** `NousResearch/Arete-27B` · **Revision:** not recorded in the retained capture.
+
+**Weights:** BF16, no weight quantization · **KV cache:** FP8.
+
+**Engine:** vLLM `0.27.1` (`vllm/vllm-openai:v0.27.1@sha256:0a51ea5b4ae2dc5d81890e5173f54203d2a3ae0cfffe51b8fd2afd4391bfd967`, recorded in the retained `vllm-serve.log` on all three GPUs).
+
+**Tested workload:** 128 input + 128 output tokens; concurrency 1, 8, 16, 32, and 64. **Configured context limit:** 8,192 tokens; this was not an 8,192-token workload test. See Technique for the GPU-specific sequence limits.
+
+| GPU configuration | Exact SKU | VRAM per GPU / total | Capture rate (2026-11-09) | List rate checked 2026-12-04 |
+|---|---|---|---:|---:|
+| 1 × NVIDIA DGX A100 | `gpu_1x_DGX_A100` | 80 / 80 GB | $1.38/hour | $1.42/hour |
+| 1 × NVIDIA RTX PRO 6000 Blackwell | `gpu_1x_pro_6000_blackwell` | 96 / 96 GB | $2.19/hour | $2.19/hour |
+| 1 × NVIDIA H100 | `gpu_1x_h100` | 80 / 80 GB | $2.73/hour | $3.10/hour |
+
+Prices are USD for the whole configuration. Results and cost comparisons above use the capture-date rates. The newer rates are dated quotes from Massed Compute inventory, not live prices or reservations; `gpu_1x_h100` was unavailable when checked 2026-12-04 — check again later. Confirm price and capacity before launch.
+
+**Manual setup required:** no verified one-click recipe reproduces this exact checkpoint and engine configuration. The model revision was not retained, so an exact reproduction cannot yet be promised; the engine image is pinned by digest above. Select a SKU above and configure the workload from Technique; the link below does not preselect a GPU or install Arete.
+
+**[Open Massed Compute — choose an Arete benchmark GPU manually](https://massedcompute.com/?utm_source=github.com&utm_campaign=gpu-benchmark&utm_content=arete-27b-footer)**
+
+If the exact configuration is unavailable, check again later or choose another configuration manually. The results above do not establish performance on a different GPU or recipe. Review the applicable billing confirmation before launching; opening this link does not launch a VM.
+
 ---
 
 <p align="center">
-  <a href="https://massedcompute.com/?utm_source=github.com&utm_campaign=gpu-benchmark">
+  <a href="https://massedcompute.com/?utm_source=github.com&amp;utm_campaign=gpu-benchmark&amp;utm_content=arete-27b-footer">
     <img src="../shared-images/logo-horizontal-on-light.png" alt="Massed Compute" height="56"/>
   </a>
 </p>
-
-<p align="center">
-  <strong><a href="https://massedcompute.com/?utm_source=github.com&utm_campaign=gpu-benchmark">LAUNCH GPU OR CPU INSTANCE</a></strong>
-</p>
-
-> **Pricing note:** Listed `$/hr` rates are point-in-time from the capture date. Confirm live pricing in the marketplace before you launch — rates can change. Pay only for the hours you use.
+<!-- benchmark-footer:end -->
