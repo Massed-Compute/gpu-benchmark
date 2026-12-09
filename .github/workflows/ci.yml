@@ -31,7 +31,8 @@ jobs:
       - name: Run gitleaks (diff only)
         run: |
           if [ "${{ github.event_name }}" = "pull_request" ]; then
-            gitleaks detect --log-opts="${{ github.event.pull_request.base.sha }}..HEAD" --verbose
+            # git log omits merge-commit patches by default; --diff-merges=first-parent scans them too.
+            gitleaks detect --log-opts="${{ github.event.pull_request.base.sha }}..HEAD --diff-merges=first-parent" --verbose
           else
-            gitleaks detect --verbose
+            gitleaks detect --verbose --log-opts="--all --full-history --diff-merges=first-parent"
           fi
