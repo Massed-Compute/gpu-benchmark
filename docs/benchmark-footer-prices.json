@@ -1,0 +1,17 @@
+{
+  "checked_on": "2026-12-04",
+  "source": "Massed Compute gpu_inventory_list",
+  "currency": "USD",
+  "unit": "cents_per_hour_for_whole_sku",
+  "note": "Historical verification snapshot; recheck price and capacity before publication or launch.",
+  "skus": {
+    "gpu_1x_DGX_A100": { "price": 142, "capacity_available_at_check": true },
+    "gpu_1x_pro_6000_blackwell": { "price": 219, "capacity_available_at_check": true },
+    "gpu_1x_h100": { "price": 310, "capacity_available_at_check": false },
+    "gpu_1x_pro_4500_blackwell": { "price": 92, "capacity_available_at_check": false },
+    "gpu_2x_pro_4500_blackwell": { "price": 184, "capacity_available_at_check": false },
+    "gpu_4x_pro_4500_blackwell": { "price": 368, "capacity_available_at_check": false },
+    "gpu_8x_pro_4500_blackwell": { "price": 736, "capacity_available_at_check": false },
+    "gpu_1x_l40s": { "price": 97, "capacity_available_at_check": false }
+  }
+}
