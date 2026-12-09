@@ -1,6 +1,6 @@
 # Benchmark footer authoring and verification
 
-Use [the post template](../templates/benchmark-post.md) and [video description template](../templates/benchmark-video-description.md) for every new post. Existing migrations are recorded individually in [the audit](benchmark-footer-audit.csv). This change adds fallback footers to Arete-27B and Muse Glimmer 30B, the existing PRO 6000 and PRO 4500 examples. It does not publish a new benchmark or change captured measurements.
+Use [the post template](../templates/benchmark-post.md) and [video description template](../templates/benchmark-video-description.md) for every new post. Existing migrations are recorded individually in [the audit](benchmark-footer-audit.csv).
 
 ## Required evidence
 
@@ -19,7 +19,10 @@ Use [the post template](../templates/benchmark-post.md) and [video description t
 | Exact SKU has no capacity | Say “Unavailable when checked [date]; check again later.” Do not silently change GPU, count, quantization, region, or recipe. |
 | Pricing or capacity lookup failed | Say “Current price/capacity could not be verified.” Never reuse an old quote as a live one. |
 
-For every destination, record its exact URL without credentials, check signed out and signed in through the applicable launch confirmation, and capture evidence. Do not press the paid launch control. Confirm SKU, image/recipe, model, quantization, and price at confirmation. Only enable a one-click claim once those checks pass. An HTTP 200 or preserved URL alone is insufficient.
+For every destination, record its exact URL without credentials and capture evidence. The check depends on the link type:
+
+- **Homepage fallback links:** open the URL signed out and confirm it lands on the public homepage with the UTM parameters still on the final URL, after any redirects. A redirect that drops the query string fails this check even if the page loads. No SKU or recipe confirmation applies, because the visitor chooses the configuration manually.
+- **Exact launch links:** check signed out and signed in through the launch confirmation. Do not press the paid launch control. Confirm SKU, image/recipe, model, quantization, and price at confirmation. Only enable a one-click claim once those checks pass. An HTTP 200 or preserved URL alone is insufficient.
 
 Keep the post's text CTA and logo destination on the exact same URL (HTML attributes escape `&` as `&amp;`; the decoded URL must match). Keep the companion video description on the same base destination and campaign, using the video UTM parameters below. A video description file is publication copy, not evidence that a video was uploaded or edited.
 
