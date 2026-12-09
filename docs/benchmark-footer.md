@@ -21,7 +21,7 @@ Use [the post template](../templates/benchmark-post.md) and [video description t
 
 For every destination, record its exact URL without credentials and capture evidence. The check depends on the link type:
 
-- **Homepage fallback links:** open the URL signed out and confirm it lands on the public homepage. No SKU or recipe confirmation applies, because the visitor chooses the configuration manually.
+- **Homepage fallback links:** open the URL signed out and confirm it lands on the public homepage with the UTM parameters still on the final URL, after any redirects. A redirect that drops the query string fails this check even if the page loads. No SKU or recipe confirmation applies, because the visitor chooses the configuration manually.
 - **Exact launch links:** check signed out and signed in through the launch confirmation. Do not press the paid launch control. Confirm SKU, image/recipe, model, quantization, and price at confirmation. Only enable a one-click claim once those checks pass. An HTTP 200 or preserved URL alone is insufficient.
 
 Keep the post's text CTA and logo destination on the exact same URL (HTML attributes escape `&` as `&amp;`; the decoded URL must match). Keep the companion video description on the same base destination and campaign, using the video UTM parameters below. A video description file is publication copy, not evidence that a video was uploaded or edited.
