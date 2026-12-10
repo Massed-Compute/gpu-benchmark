@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <g id="background">
+    <path fill="#ffffff" d="M0 128H1024V896H0Z"/>
+  </g>
+  <g id="circle">
+    <path fill="#df2224" d="M539 424C539 530 451 616 346 616 239 616 154 530 154 424 154 320 239 234 346 234 451 234 539 320 539 424Z"/>
+  </g>
+  <g id="square">
+    <path fill="#2251b2" d="M589 282H896V640H589Z"/>
+  </g>
+  <g id="baseline">
+    <path fill="#1b1b1a" d="M51 790H974V800H51Z"/>
+  </g>
+</svg>
