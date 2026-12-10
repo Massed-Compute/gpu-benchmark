@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <g id="background">
+    <path fill="#87cfe5" d="M0 114H1024V910H0Z"/>
+  </g>
+  <g id="sun">
+    <path fill="#fbd51e" d="M957 256A80 80 0 1 1 796 256 80 80 0 1 1 957 256Z"/>
+  </g>
+  <g id="pyramid">
+    <path fill="#b3372b" d="M204 678 410 398 616 678Z"/>
+  </g>
+  <g id="foreground">
+    <path fill="#439237" d="M0 661H1024V910H0Z"/>
+  </g>
+  <g id="temple">
+    <path fill="#e7dec6" d="M285 524H536V678H285Z"/>
+  </g>
+</svg>
