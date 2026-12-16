@@ -1,0 +1,95 @@
+{
+  "id": "20261216T151601Z-gpu_1x_pro_6000_blackwell_low_storage",
+  "date": "2026-12-16",
+  "model": {
+    "hf_id": "Qwen/Qwen4-35B-A3B"
+  },
+  "hardware": {
+    "sku": "gpu_1x_pro_6000_blackwell_low_storage",
+    "count": 1,
+    "price_usd_per_hour": 2.19
+  },
+  "results": [
+    {
+      "engine": "vllm",
+      "sku": "gpu_1x_pro_6000_blackwell_low_storage",
+      "gpu_count": 1,
+      "price_usd_per_hour": 2.19,
+      "max_concurrency": 1,
+      "metrics": {
+        "request_s": 1.16,
+        "output_tok_s": 148.15,
+        "ttft_ms_mean": 31.93,
+        "ttft_ms_p50": 32.88,
+        "tpot_ms_mean": 6.55,
+        "tpot_ms_p50": 6.55
+      },
+      "raw_stdout_path": "results/raw/qwen4-35b-a3b/gpu_1x_pro_6000_blackwell_low_storage/20261216T151601Z/vllm-c1.txt"
+    },
+    {
+      "engine": "vllm",
+      "sku": "gpu_1x_pro_6000_blackwell_low_storage",
+      "gpu_count": 1,
+      "price_usd_per_hour": 2.19,
+      "max_concurrency": 8,
+      "metrics": {
+        "request_s": 4.04,
+        "output_tok_s": 516.95,
+        "ttft_ms_mean": 84.52,
+        "ttft_ms_p50": 82.91,
+        "tpot_ms_mean": 14.93,
+        "tpot_ms_p50": 15.07
+      },
+      "raw_stdout_path": "results/raw/qwen4-35b-a3b/gpu_1x_pro_6000_blackwell_low_storage/20261216T151601Z/vllm-c8.txt"
+    },
+    {
+      "engine": "vllm",
+      "sku": "gpu_1x_pro_6000_blackwell_low_storage",
+      "gpu_count": 1,
+      "price_usd_per_hour": 2.19,
+      "max_concurrency": 16,
+      "metrics": {
+        "request_s": 5.67,
+        "output_tok_s": 725.64,
+        "ttft_ms_mean": 128.98,
+        "ttft_ms_p50": 135.25,
+        "tpot_ms_mean": 21.19,
+        "tpot_ms_p50": 21.19
+      },
+      "raw_stdout_path": "results/raw/qwen4-35b-a3b/gpu_1x_pro_6000_blackwell_low_storage/20261216T151601Z/vllm-c16.txt"
+    },
+    {
+      "engine": "vllm",
+      "sku": "gpu_1x_pro_6000_blackwell_low_storage",
+      "gpu_count": 1,
+      "price_usd_per_hour": 2.19,
+      "max_concurrency": 32,
+      "metrics": {
+        "request_s": 7.91,
+        "output_tok_s": 1012.25,
+        "ttft_ms_mean": 179.34,
+        "ttft_ms_p50": 181.16,
+        "tpot_ms_mean": 30.43,
+        "tpot_ms_p50": 30.64
+      },
+      "raw_stdout_path": "results/raw/qwen4-35b-a3b/gpu_1x_pro_6000_blackwell_low_storage/20261216T151601Z/vllm-c32.txt",
+      "screenshot": "qwen4-35b-a3b/images/1xBlackwell-vllm-showcase.png"
+    },
+    {
+      "engine": "vllm",
+      "sku": "gpu_1x_pro_6000_blackwell_low_storage",
+      "gpu_count": 1,
+      "price_usd_per_hour": 2.19,
+      "max_concurrency": 64,
+      "metrics": {
+        "request_s": 11.56,
+        "output_tok_s": 1479.26,
+        "ttft_ms_mean": 280.32,
+        "ttft_ms_p50": 284.54,
+        "tpot_ms_mean": 41.37,
+        "tpot_ms_p50": 41.04
+      },
+      "raw_stdout_path": "results/raw/qwen4-35b-a3b/gpu_1x_pro_6000_blackwell_low_storage/20261216T151601Z/vllm-c64.txt"
+    }
+  ]
+}

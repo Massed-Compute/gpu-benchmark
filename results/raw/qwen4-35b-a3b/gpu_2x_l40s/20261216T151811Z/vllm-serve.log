@@ -1,0 +1,173 @@
+85ba1e76db9a8e730700a46cab73d63efc34a9bf02934d098d99945d9590045f
+VLLM_READY profile=fp8-kv
+
+Unable to find image 'vllm/vllm-openai:qwen4' locally
+qwen4: Pulling from vllm/vllm-openai
+2f7571f14c6f: Pulling fs layer
+04e172183bde: Pulling fs layer
+79ef1842466c: Pulling fs layer
+90a4717e6b72: Pulling fs layer
+4f4fb700ef54: Pulling fs layer
+58822d06ab87: Pulling fs layer
+52a3782a2183: Pulling fs layer
+336b0ccc8a2f: Pulling fs layer
+fdfce7fbb9f8: Pulling fs layer
+586793f19551: Pulling fs layer
+658b8def886c: Pulling fs layer
+b5d16267f551: Pulling fs layer
+2794424e700f: Pulling fs layer
+52a3782a2183: Waiting
+04bd06a5e04b: Pulling fs layer
+875fdebca732: Pulling fs layer
+df764e7976b8: Pulling fs layer
+58822d06ab87: Waiting
+4f4fb700ef54: Waiting
+336b0ccc8a2f: Waiting
+3c19740541e4: Pulling fs layer
+184a1e243a3f: Pulling fs layer
+b5d16267f551: Waiting
+658b8def886c: Waiting
+90a4717e6b72: Waiting
+78aa3897d786: Pulling fs layer
+83a0f8fa52ab: Pulling fs layer
+2794424e700f: Waiting
+ac7ba0286f39: Pulling fs layer
+04bd06a5e04b: Waiting
+3b4a8f858c8d: Pulling fs layer
+875fdebca732: Waiting
+a053be4ee495: Pulling fs layer
+692bd9849666: Pulling fs layer
+05ff569edada: Pulling fs layer
+7ef22e178dc0: Pulling fs layer
+ecda10d10c71: Pulling fs layer
+f38b1765e153: Pulling fs layer
+35994013efee: Pulling fs layer
+bd5b5a3d2a3a: Pulling fs layer
+dde320ce3f66: Pulling fs layer
+3c19740541e4: Waiting
+a8e4132c4be3: Pulling fs layer
+2b55aa2a532b: Pulling fs layer
+95b16d1bde56: Pulling fs layer
+586793f19551: Waiting
+df764e7976b8: Waiting
+ab63b7e907a8: Pulling fs layer
+77dd453417b8: Pulling fs layer
+78aa3897d786: Waiting
+83a0f8fa52ab: Waiting
+3b4a8f858c8d: Waiting
+bd5b5a3d2a3a: Waiting
+ac7ba0286f39: Waiting
+77dd453417b8: Waiting
+05ff569edada: Waiting
+7ef22e178dc0: Waiting
+35994013efee: Waiting
+a053be4ee495: Waiting
+ecda10d10c71: Waiting
+692bd9849666: Waiting
+ab63b7e907a8: Waiting
+2b55aa2a532b: Waiting
+dde320ce3f66: Waiting
+95b16d1bde56: Waiting
+f38b1765e153: Waiting
+a8e4132c4be3: Waiting
+184a1e243a3f: Waiting
+79ef1842466c: Verifying Checksum
+79ef1842466c: Download complete
+04e172183bde: Verifying Checksum
+04e172183bde: Download complete
+2f7571f14c6f: Verifying Checksum
+2f7571f14c6f: Download complete
+58822d06ab87: Verifying Checksum
+58822d06ab87: Download complete
+52a3782a2183: Verifying Checksum
+52a3782a2183: Download complete
+336b0ccc8a2f: Download complete
+fdfce7fbb9f8: Verifying Checksum
+fdfce7fbb9f8: Download complete
+4f4fb700ef54: Download complete
+90a4717e6b72: Verifying Checksum
+90a4717e6b72: Download complete
+b5d16267f551: Verifying Checksum
+b5d16267f551: Download complete
+2794424e700f: Verifying Checksum
+2794424e700f: Download complete
+2f7571f14c6f: Pull complete
+04bd06a5e04b: Verifying Checksum
+04bd06a5e04b: Download complete
+04e172183bde: Pull complete
+79ef1842466c: Pull complete
+875fdebca732: Verifying Checksum
+875fdebca732: Download complete
+586793f19551: Verifying Checksum
+586793f19551: Download complete
+df764e7976b8: Verifying Checksum
+df764e7976b8: Download complete
+3c19740541e4: Verifying Checksum
+3c19740541e4: Download complete
+184a1e243a3f: Verifying Checksum
+184a1e243a3f: Download complete
+78aa3897d786: Download complete
+83a0f8fa52ab: Verifying Checksum
+83a0f8fa52ab: Download complete
+90a4717e6b72: Pull complete
+4f4fb700ef54: Pull complete
+58822d06ab87: Pull complete
+52a3782a2183: Pull complete
+336b0ccc8a2f: Pull complete
+fdfce7fbb9f8: Pull complete
+586793f19551: Pull complete
+658b8def886c: Download complete
+a053be4ee495: Verifying Checksum
+a053be4ee495: Download complete
+692bd9849666: Verifying Checksum
+692bd9849666: Download complete
+05ff569edada: Verifying Checksum
+05ff569edada: Download complete
+7ef22e178dc0: Verifying Checksum
+7ef22e178dc0: Download complete
+ecda10d10c71: Verifying Checksum
+ecda10d10c71: Download complete
+f38b1765e153: Verifying Checksum
+f38b1765e153: Download complete
+35994013efee: Verifying Checksum
+35994013efee: Download complete
+bd5b5a3d2a3a: Verifying Checksum
+bd5b5a3d2a3a: Download complete
+dde320ce3f66: Download complete
+2b55aa2a532b: Download complete
+95b16d1bde56: Download complete
+ab63b7e907a8: Download complete
+77dd453417b8: Verifying Checksum
+77dd453417b8: Download complete
+658b8def886c: Pull complete
+b5d16267f551: Pull complete
+2794424e700f: Pull complete
+04bd06a5e04b: Pull complete
+875fdebca732: Pull complete
+df764e7976b8: Pull complete
+3c19740541e4: Pull complete
+184a1e243a3f: Pull complete
+78aa3897d786: Pull complete
+83a0f8fa52ab: Pull complete
+3b4a8f858c8d: Verifying Checksum
+3b4a8f858c8d: Download complete
+ac7ba0286f39: Verifying Checksum
+ac7ba0286f39: Download complete
+ac7ba0286f39: Pull complete
+3b4a8f858c8d: Pull complete
+a053be4ee495: Pull complete
+692bd9849666: Pull complete
+05ff569edada: Pull complete
+7ef22e178dc0: Pull complete
+ecda10d10c71: Pull complete
+f38b1765e153: Pull complete
+35994013efee: Pull complete
+bd5b5a3d2a3a: Pull complete
+dde320ce3f66: Pull complete
+a8e4132c4be3: Pull complete
+2b55aa2a532b: Pull complete
+95b16d1bde56: Pull complete
+ab63b7e907a8: Pull complete
+77dd453417b8: Pull complete
+Digest: sha256:63a160daa7b2c7eac713d2097c6d84d52d4ccf9a935788acdd610a563d39d286
+Status: Downloaded newer image for vllm/vllm-openai:qwen4
