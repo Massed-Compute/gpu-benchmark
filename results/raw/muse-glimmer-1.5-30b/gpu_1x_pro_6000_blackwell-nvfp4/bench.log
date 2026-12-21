@@ -1,0 +1,19 @@
+start 2026-12-21T20:46:27Z sku=gpu_1x_pro_6000_blackwell var=nvfp4 model=meta-models/Muse-Glimmer-1.5-30B-NVFP4 rev=10be8b0abc62ea899ac715f7d9ad29517b203604 kv=fp8
+name, memory.total [MiB], driver_version
+NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887 MiB, 595.91.07
+docker.io/vllm/vllm-openai@sha256:f0c97be473128998c07e70b85dc8afb30dd36654637087d7900a3d96908faabf
+kv_cache_dtype_used=fp8
+0.36.0rc1.dev481+g5abeebdb5
+["vllm/vllm-openai@sha256:f0c97be473128998c07e70b85dc8afb30dd36654637087d7900a3d96908faabf"]
+{"id":"chatcmpl-93f812415744844b","object":"chat.completion","created":1797886127,"model":"muse","choices":[{"index":0,"message":{"role":"assistant","content":" to=selfIn two sentences, explain why sky is blue.\n\nNeed exactly two sentences.assistant to=userSunlight appears white but is made of many colors, and when it hits the atmosphere, air molecules scatter short blue wavelengths much more strongly than longer red wavelengths. This scattered blue light reaches your eyes from all directions, making the sky look blue.","refusal":null,"audio":null,"function_call":null,"reasoning":null},"logprobs":null,"finish_reason":"stop","stop_reason":200008,"token_ids":null,"routed_experts":null,"weight_versions":null}],"service_tier":null,"system_fingerprint":"vllm-0.36.0rc1.dev481+g5abeebdb5-c8a16a76","usage":{"prompt_tokens":163,"total_tokens":237,"completion_tokens":74,"completion_tokens_details":null},"prompt_logprobs":null,"prompt_token_ids":null,"prompt_text":null,"kv_transfer_params":null,"ec_transfer_params":null,"metrics":null}
+c1 Output token throughput (tok/s):         75.72     
+c1 Median TTFT (ms):                        22.22     
+c8 Output token throughput (tok/s):         585.58    
+c8 Median TTFT (ms):                        78.35     
+c16 Output token throughput (tok/s):         1131.37   
+c16 Median TTFT (ms):                        139.27    
+c32 Output token throughput (tok/s):         2078.52   
+c32 Median TTFT (ms):                        227.19    
+c64 Output token throughput (tok/s):         3501.91   
+c64 Median TTFT (ms):                        429.28    
+done 2026-12-21T20:50:13Z
