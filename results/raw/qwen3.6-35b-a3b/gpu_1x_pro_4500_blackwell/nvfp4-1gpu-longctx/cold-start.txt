@@ -1,0 +1,1 @@
+ready_seconds 186 (weights on disk, image pulled)

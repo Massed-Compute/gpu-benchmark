@@ -15,6 +15,8 @@ This repository covers benchmarking LLM inference speeds on different GPUs, incl
 
 ### Newest
 
+- [Qwen3.6-35B-A3B NVFP4 (PRO 6000 vs PRO 4500 Blackwell, repeated capture)](./qwen3.6-35b-a3b/pro-6000-nvfp4.md)
+- [Qwen3.6-35B-A3B NVFP4 (PRO 4500 Blackwell, repeated capture)](./qwen3.6-35b-a3b/pro-4500-blackwell.md)
 - [Arete 27B](./arete-27b/arete-27b.md)
 - [MiniCPM-V-4.7-35B-A3B (Blackwell)](./minicpm-v-4.7-35b-a3b/minicpm-v-4.7-35b-a3b.md)
 - [LFM2.5-24B-A2B (L40S FP8 / A100 BF16 / Blackwell BF16)](./lfm2.5-24b-a2b/lfm2.5-24b-a2b.md)

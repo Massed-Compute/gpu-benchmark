@@ -1,0 +1,197 @@
+{
+  "model": "nvidia/Qwen3.6-35B-A3B-NVFP4",
+  "revision": "1355db6a052410cfd62085d94b58866fd0f2c3c5",
+  "image_digest": "sha256:20fdb089454afbb324efa4110a2c025ff7b27cc1a086e07aa580b18df8ad1ce1",
+  "sku": "gpu_1x_pro_4500_blackwell",
+  "captured": "2026-12-07",
+  "price_checked": "2026-12-07",
+  "usd_per_hour": 0.92,
+  "primary": {
+    "image_digest": "sha256:20fdb089454afbb324efa4110a2c025ff7b27cc1a086e07aa580b18df8ad1ce1",
+    "max_model_len": 8192,
+    "cold_start_seconds": 191,
+    "vram": {
+      "peak_used_mib": 29121.0,
+      "total_mib": 32623.0,
+      "samples": 197
+    },
+    "rows": [
+      {
+        "concurrency": 1,
+        "repeats": 3,
+        "requests": 15,
+        "failed": 0,
+        "output_tps_mean": 185.9730009728385,
+        "output_tps_sample_sd": 0.152189078370546,
+        "output_tps_min": 185.83759494847254,
+        "output_tps_max": 186.137711314638,
+        "run_output_tps": [
+          185.94369665540495,
+          186.137711314638,
+          185.83759494847254
+        ],
+        "mean_run_median_ttft_ms": 24.038889000015235,
+        "mean_run_p95_ttft_ms": 26.544922666638133,
+        "mean_run_median_tpot_ms": 5.224260259842654,
+        "mean_run_p95_e2el_ms": 690.8347747333133,
+        "usd_per_million_output": 1.374154066551196
+      },
+      {
+        "concurrency": 8,
+        "repeats": 3,
+        "requests": 120,
+        "failed": 0,
+        "output_tps_mean": 705.2274743036015,
+        "output_tps_sample_sd": 4.169484460363253,
+        "output_tps_min": 702.5785827685028,
+        "output_tps_max": 710.0336051361262,
+        "run_output_tps": [
+          710.0336051361262,
+          703.0702350061755,
+          702.5785827685028
+        ],
+        "mean_run_median_ttft_ms": 77.91313383330589,
+        "mean_run_p95_ttft_ms": 88.91801811665232,
+        "mean_run_median_tpot_ms": 10.81796814829414,
+        "mean_run_p95_e2el_ms": 1470.0607121999572,
+        "usd_per_million_output": 0.362373226890957
+      },
+      {
+        "concurrency": 32,
+        "repeats": 3,
+        "requests": 480,
+        "failed": 0,
+        "output_tps_mean": 1344.4723848103652,
+        "output_tps_sample_sd": 4.721176550852213,
+        "output_tps_min": 1340.8127446348433,
+        "output_tps_max": 1349.8014595849982,
+        "run_output_tps": [
+          1349.8014595849982,
+          1340.8127446348433,
+          1342.8029502112538
+        ],
+        "mean_run_median_ttft_ms": 260.3568826666181,
+        "mean_run_p95_ttft_ms": 275.76232790002376,
+        "mean_run_median_tpot_ms": 22.054315103674362,
+        "mean_run_p95_e2el_ms": 3081.9560731999995,
+        "usd_per_million_output": 0.19007869439549782
+      }
+    ]
+  },
+  "replay": {
+    "image_digest": "sha256:20fdb089454afbb324efa4110a2c025ff7b27cc1a086e07aa580b18df8ad1ce1",
+    "max_model_len": 8192,
+    "cold_start_seconds": 190,
+    "vram": {
+      "peak_used_mib": 29101.0,
+      "total_mib": 32623.0,
+      "samples": 197
+    },
+    "rows": [
+      {
+        "concurrency": 1,
+        "repeats": 3,
+        "requests": 15,
+        "failed": 0,
+        "output_tps_mean": 185.9921349784768,
+        "output_tps_sample_sd": 0.20678993783027566,
+        "output_tps_min": 185.75443454093545,
+        "output_tps_max": 186.1306309317041,
+        "run_output_tps": [
+          186.0913394627908,
+          185.75443454093545,
+          186.1306309317041
+        ],
+        "mean_run_median_ttft_ms": 23.90543166666248,
+        "mean_run_p95_ttft_ms": 26.354539466653176,
+        "mean_run_median_tpot_ms": 5.230079049868477,
+        "mean_run_p95_e2el_ms": 690.6498404666914,
+        "usd_per_million_output": 1.3740126999731934
+      },
+      {
+        "concurrency": 8,
+        "repeats": 3,
+        "requests": 120,
+        "failed": 0,
+        "output_tps_mean": 702.562910397747,
+        "output_tps_sample_sd": 6.356856909819446,
+        "output_tps_min": 698.3871650869395,
+        "output_tps_max": 709.8787839231173,
+        "run_output_tps": [
+          709.8787839231173,
+          698.3871650869395,
+          699.4227821831843
+        ],
+        "mean_run_median_ttft_ms": 79.70719783332925,
+        "mean_run_p95_ttft_ms": 89.14606716664366,
+        "mean_run_median_tpot_ms": 10.80931101312354,
+        "mean_run_p95_e2el_ms": 1483.158144049931,
+        "usd_per_million_output": 0.3637475758731358
+      },
+      {
+        "concurrency": 32,
+        "repeats": 3,
+        "requests": 480,
+        "failed": 0,
+        "output_tps_mean": 1331.7024472364374,
+        "output_tps_sample_sd": 2.363126171309085,
+        "output_tps_min": 1329.6630778439542,
+        "output_tps_max": 1334.292193925811,
+        "run_output_tps": [
+          1329.6630778439542,
+          1331.1520699395467,
+          1334.292193925811
+        ],
+        "mean_run_median_ttft_ms": 255.7902961666514,
+        "mean_run_p95_ttft_ms": 269.3022643000063,
+        "mean_run_median_tpot_ms": 22.369106885826668,
+        "mean_run_p95_e2el_ms": 3116.6255085833996,
+        "usd_per_million_output": 0.19190139365282918
+      }
+    ]
+  },
+  "replay_c32_delta_percent": -0.949810328438172,
+  "long_context": {
+    "max_model_len": 131072,
+    "kv_capacity": [
+      "(EngineCore pid=163) INFO 12-07 15:08:42 [utils.py:419] Using LBNHC KV cache layout.",
+      "(EngineCore pid=163) INFO 12-07 15:09:10 [gpu_worker.py:795] Available KV cache memory: 7.04 GiB",
+      "(EngineCore pid=163) WARNING 12-07 15:11:02 [extensible_kv_cache.py:662] gpu_memory_utilization=0.92 caps this instance at 28.87 GiB, keeping 1.16 GiB of free device memory out of the KV cache. The extensible KV cache is sized from the memory measured after warmup and CUDA graph capture, so vLLM's own use needs no headroom below 1.0. Leave gpu_memory_utilization unset unless it leaves room for memory vLLM does not measure: other processes sharing the GPU (including ones that allocate on it later), the CPU on a unified-memory device, weight transfer buffers for weight updates, or a KV connector's own device buffers.",
+      "(EngineCore pid=163) INFO 12-07 15:11:02 [extensible_kv_cache.py:693] Memory after warmup: 9.18 GiB free, 0.04 GiB committed to the KV cache, 1.78 GiB kept for transient activations (1.23 GiB allocated at peak, 1.78 GiB of torch reservation growth); 254 KV cache blocks (5.27 GiB) fit within the requested 28.87 GiB. Torch may reserve up to 24.56 GiB.",
+      "(EngineCore pid=163) INFO 12-07 15:11:02 [kv_cache_utils.py:1168] GPU KV cache size: 268,486 tokens, Maximum concurrency for 131,072 tokens per request: 2.05x",
+      "(EngineCore pid=163) INFO 12-07 15:11:02 [extensible_kv_cache.py:536] Extended KV cache to 254 blocks (5.27 GiB)."
+    ],
+    "runs": [
+      {
+        "name": "long-120k-c1",
+        "completed": 2,
+        "failed": 0,
+        "input_tokens_per_request": 120000.0,
+        "output_tokens_per_request": 256.0,
+        "median_ttft_ms": 16910.792019500037,
+        "median_e2el_ms": 19038.11287150006,
+        "output_tps": 13.446055206749401
+      },
+      {
+        "name": "long-32k-c1",
+        "completed": 3,
+        "failed": 0,
+        "input_tokens_per_request": 32000.0,
+        "output_tokens_per_request": 256.0,
+        "median_ttft_ms": 2398.0795299999045,
+        "median_e2el_ms": 3940.3211440001087,
+        "output_tps": 64.94426571315553
+      },
+      {
+        "name": "long-32k-c4",
+        "completed": 8,
+        "failed": 0,
+        "input_tokens_per_request": 32000.0,
+        "output_tokens_per_request": 256.0,
+        "median_ttft_ms": 6152.18174000006,
+        "median_e2el_ms": 12235.43359600012,
+        "output_tps": 83.52968139528386
+      }
+    ]
+  }
+}

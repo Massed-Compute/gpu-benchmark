@@ -1,0 +1,43 @@
+{
+ "id": "chatcmpl-8cec696e0b16c6fb",
+ "object": "chat.completion",
+ "created": 1796656375,
+ "model": "nvidia/Qwen3.6-35B-A3B-NVFP4",
+ "choices": [
+  {
+   "index": 0,
+   "message": {
+    "role": "assistant",
+    "content": "NVFP4 (NVIDIA FP4) is a 4-bit floating-point data format developed by NVIDIA that enables faster inference and training with minimal accuracy loss by using two bits of exponent and two bits of mantissa, particularly optimized for deep learning workloads on NVIDIA's Blackwell architecture.",
+    "refusal": null,
+    "audio": null,
+    "function_call": null,
+    "reasoning": null
+   },
+   "logprobs": null,
+   "finish_reason": "stop",
+   "stop_reason": null,
+   "token_ids": null,
+   "routed_experts": null,
+   "weight_versions": null
+  }
+ ],
+ "service_tier": null,
+ "system_fingerprint": "vllm-0.34.0-40ed1d5a",
+ "usage": {
+  "prompt_tokens": 22,
+  "total_tokens": 81,
+  "completion_tokens": 59,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "prompt_logprobs": null,
+ "prompt_token_ids": null,
+ "prompt_text": null,
+ "kv_transfer_params": null,
+ "ec_transfer_params": null,
+ "metrics": null,
+ "_client_seconds": 0.34,
+ "_enable_thinking": false
+}
