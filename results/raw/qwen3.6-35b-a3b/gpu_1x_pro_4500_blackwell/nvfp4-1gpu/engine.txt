@@ -1,0 +1,15 @@
+image=vllm/vllm-openai:v0.34.0
+digests=["vllm/vllm-openai@sha256:20fdb089454afbb324efa4110a2c025ff7b27cc1a086e07aa580b18df8ad1ce1"]
+revision=1355db6a052410cfd62085d94b58866fd0f2c3c5
+sku=gpu_1x_pro_4500_blackwell
+variant=nvfp4-1gpu
+tensor_parallel=1
+max_model_len=8192
+prefix_caching=off
+kv_cache_dtype=auto
+attention_backend=auto
+mm_inputs=disabled (limit image=0 video=0)
+gpu_memory_utilization=0.92
+max_num_batched_tokens=16384
+quantization=modelopt_fp4 (nvfp4)
+safetensors_bytes 23424338320
