@@ -1,0 +1,68 @@
+(Reading database ... 
+(Reading database ... 5%
+(Reading database ... 10%
+(Reading database ... 15%
+(Reading database ... 20%
+(Reading database ... 25%
+(Reading database ... 30%
+(Reading database ... 35%
+(Reading database ... 40%
+(Reading database ... 45%
+(Reading database ... 50%
+(Reading database ... 55%
+(Reading database ... 60%
+(Reading database ... 65%
+(Reading database ... 70%
+(Reading database ... 75%
+(Reading database ... 80%
+(Reading database ... 85%
+(Reading database ... 90%
+(Reading database ... 95%
+(Reading database ... 100%
+(Reading database ... 113030 files and directories currently installed.)
+Preparing to unpack .../git-man_1%3a2.43.0-1ubuntu7.5_all.deb ...
+Unpacking git-man (1:2.43.0-1ubuntu7.5) over (1:2.43.0-1ubuntu7.4) ...
+Preparing to unpack .../git_1%3a2.43.0-1ubuntu7.5_amd64.deb ...
+Unpacking git (1:2.43.0-1ubuntu7.5) over (1:2.43.0-1ubuntu7.4) ...
+Setting up git-man (1:2.43.0-1ubuntu7.5) ...
+Setting up git (1:2.43.0-1ubuntu7.5) ...
+Processing triggers for man-db (2.12.0-4build2) ...
+BOOTSTRAP_OK
+
+++ seq 1 18
++ for i in $(seq 1 18)
++ sudo apt-get update -qq
++ break
++ sudo DEBIAN_FRONTEND=noninteractive apt-get install -y -qq python3-venv python3-pip git curl jq
++ sudo systemctl enable --now docker
+Synchronizing state of docker.service with SysV service script with /usr/lib/systemd/systemd-sysv-install.
+Executing: /usr/lib/systemd/systemd-sysv-install enable docker
++ mkdir -p /home/Ubuntu/mc-bench /home/Ubuntu/.cache/huggingface
++ python3 -m venv /home/Ubuntu/mc-bench/venv
++ . /home/Ubuntu/mc-bench/venv/bin/activate
+++ deactivate nondestructive
+++ '[' -n '' ']'
+++ '[' -n '' ']'
+++ hash -r
+++ '[' -n '' ']'
+++ unset VIRTUAL_ENV
+++ unset VIRTUAL_ENV_PROMPT
+++ '[' '!' nondestructive = nondestructive ']'
+++ '[' linux-gnu = cygwin ']'
+++ '[' linux-gnu = msys ']'
+++ export VIRTUAL_ENV=/home/Ubuntu/mc-bench/venv
+++ VIRTUAL_ENV=/home/Ubuntu/mc-bench/venv
+++ _OLD_VIRTUAL_PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin
+++ PATH=/home/Ubuntu/mc-bench/venv/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin
+++ export PATH
+++ '[' -n '' ']'
+++ '[' -z '' ']'
+++ _OLD_VIRTUAL_PS1=
+++ PS1='(venv) '
+++ export PS1
+++ VIRTUAL_ENV_PROMPT='(venv) '
+++ export VIRTUAL_ENV_PROMPT
+++ hash -r
++ pip install -q -U pip wheel
++ pip install -q 'openai>=1.40' aiohttp numpy transformers datasets pillow pandas
++ echo BOOTSTRAP_OK

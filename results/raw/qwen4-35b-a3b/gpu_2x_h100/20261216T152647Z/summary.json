@@ -1,0 +1,95 @@
+{
+  "id": "20261216T152647Z-gpu_2x_h100",
+  "date": "2026-12-16",
+  "model": {
+    "hf_id": "Qwen/Qwen4-35B-A3B"
+  },
+  "hardware": {
+    "sku": "gpu_2x_h100",
+    "count": 2,
+    "price_usd_per_hour": 6.2
+  },
+  "results": [
+    {
+      "engine": "vllm",
+      "sku": "gpu_2x_h100",
+      "gpu_count": 2,
+      "price_usd_per_hour": 6.2,
+      "max_concurrency": 1,
+      "metrics": {
+        "request_s": 1.29,
+        "output_tok_s": 165.55,
+        "ttft_ms_mean": 42.44,
+        "ttft_ms_p50": 43.14,
+        "tpot_ms_mean": 5.75,
+        "tpot_ms_p50": 5.75
+      },
+      "raw_stdout_path": "results/raw/qwen4-35b-a3b/gpu_2x_h100/20261216T152647Z/vllm-c1.txt"
+    },
+    {
+      "engine": "vllm",
+      "sku": "gpu_2x_h100",
+      "gpu_count": 2,
+      "price_usd_per_hour": 6.2,
+      "max_concurrency": 8,
+      "metrics": {
+        "request_s": 4.65,
+        "output_tok_s": 594.78,
+        "ttft_ms_mean": 359.09,
+        "ttft_ms_p50": 177.5,
+        "tpot_ms_mean": 10.72,
+        "tpot_ms_p50": 10.37
+      },
+      "raw_stdout_path": "results/raw/qwen4-35b-a3b/gpu_2x_h100/20261216T152647Z/vllm-c8.txt"
+    },
+    {
+      "engine": "vllm",
+      "sku": "gpu_2x_h100",
+      "gpu_count": 2,
+      "price_usd_per_hour": 6.2,
+      "max_concurrency": 16,
+      "metrics": {
+        "request_s": 7.6,
+        "output_tok_s": 972.23,
+        "ttft_ms_mean": 239.7,
+        "ttft_ms_p50": 239.81,
+        "tpot_ms_mean": 14.67,
+        "tpot_ms_p50": 14.41
+      },
+      "raw_stdout_path": "results/raw/qwen4-35b-a3b/gpu_2x_h100/20261216T152647Z/vllm-c16.txt"
+    },
+    {
+      "engine": "vllm",
+      "sku": "gpu_2x_h100",
+      "gpu_count": 2,
+      "price_usd_per_hour": 6.2,
+      "max_concurrency": 32,
+      "metrics": {
+        "request_s": 11.08,
+        "output_tok_s": 1417.83,
+        "ttft_ms_mean": 247.24,
+        "ttft_ms_p50": 274.11,
+        "tpot_ms_mean": 20.76,
+        "tpot_ms_p50": 20.63
+      },
+      "raw_stdout_path": "results/raw/qwen4-35b-a3b/gpu_2x_h100/20261216T152647Z/vllm-c32.txt",
+      "screenshot": "qwen4-35b-a3b/images/2xH100-vllm-showcase.png"
+    },
+    {
+      "engine": "vllm",
+      "sku": "gpu_2x_h100",
+      "gpu_count": 2,
+      "price_usd_per_hour": 6.2,
+      "max_concurrency": 64,
+      "metrics": {
+        "request_s": 14.65,
+        "output_tok_s": 1875.13,
+        "ttft_ms_mean": 622.98,
+        "ttft_ms_p50": 637.38,
+        "tpot_ms_mean": 29.44,
+        "tpot_ms_p50": 29.11
+      },
+      "raw_stdout_path": "results/raw/qwen4-35b-a3b/gpu_2x_h100/20261216T152647Z/vllm-c64.txt"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "model": "Qwen/Qwen4-35B-A3B",
+  "revision": "c93e56b88723044caa5fb44d752795e41f7a0cc8",
+  "weights": "BF16 (no weight quantization)",
+  "engine_image": "vllm/vllm-openai:qwen4@sha256:63a160daa7b2c7eac713d2097c6d84d52d4ccf9a935788acdd610a563d39d286",
+  "engine_version": "0.1.dev26393+gf247de72b",
+  "serve_flags": "--revision c93e56b88723044caa5fb44d752795e41f7a0cc8 --tensor-parallel-size <gpu count> --max-model-len 8192 --gpu-memory-utilization 0.92 --max-num-batched-tokens 16384 --max-num-seqs 128 --kv-cache-dtype fp8 --limit-mm-per-prompt {\"image\":0,\"video\":0} --trust-remote-code",
+  "serve_env": "VLLM_ENGINE_READY_TIMEOUT_S=3600",
+  "speculative_decoding": "off (no MTP)",
+  "prefix_caching": "server default, unchanged",
+  "bench": "vllm bench serve --endpoint /v1/completions --dataset-name random --random-input-len 128 --random-output-len 128 --request-rate inf --max-concurrency {1,8,16,32,64} --num-prompts 5x concurrency",
+  "capture_date": "2026-12-16"
+}
