@@ -1,0 +1,17 @@
+{
+  "model": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+  "revision": "001e8a39c5a0559a4da5683056bcc5547f0a2a18",
+  "weights": "MXFP4 experts, as published (no further quantization)",
+  "engine_image": "vllm/vllm-openai@sha256:c99338b3803c0e18f6f7d46994a286a14585694f00c35e424049df3219ae1964",
+  "engine_tag_at_capture": "vllm/vllm-openai:nightly",
+  "engine_version": "0.36.0rc1.dev929+g5a75d5f1a",
+  "serve_flags": "see serve-args.txt per GPU; identical on all three",
+  "serve_env": "VLLM_ENGINE_READY_TIMEOUT_S=3600",
+  "kv_cache_dtype": "auto, which vLLM resolved to fp8_ds_mla on the sparse-attention layers",
+  "speculative_decoding": "off (no MTP)",
+  "prefix_caching": "off",
+  "bench": "vllm bench serve --backend openai --endpoint /v1/completions --tokenizer-mode mistral --dataset-name random --random-input-len 128 --random-output-len 128 --ignore-eos --request-rate inf --max-concurrency {1,8,16,32,64} --num-prompts 5x concurrency",
+  "order": "c8 warm-up (discarded), then c1, c8, c16, c32, c64, then c32 twice more (r2, r3). Headline is the first c32 run.",
+  "h100_host_setting": "NVreg_NvLinkDisable=1",
+  "capture_date": "2026-12-28"
+}

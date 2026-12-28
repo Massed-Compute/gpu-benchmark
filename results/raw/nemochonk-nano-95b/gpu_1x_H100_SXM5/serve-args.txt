@@ -1,0 +1,1 @@
+mistralai/NemoChonk-Nano-95B-A7B-Preview --revision 001e8a39c5a0559a4da5683056bcc5547f0a2a18 --tokenizer-mode mistral --config-format mistral --tensor-parallel-size 1 --max-model-len 8192 --gpu-memory-utilization 0.92 --max-num-batched-tokens 16384 --max-num-seqs 128 --no-enable-prefix-caching --limit-mm-per-prompt \{\"image\":0\} 

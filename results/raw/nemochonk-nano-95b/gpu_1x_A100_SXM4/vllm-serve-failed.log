@@ -1,0 +1,95 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Parse safetensors files:   0%|          | 0/4 [00:00<?, ?it/s]Parse safetensors files:  25%|██▌       | 1/4 [00:00<00:01,  2.59it/s]Parse safetensors files:  50%|█████     | 2/4 [00:00<00:00,  4.56it/s]Parse safetensors files: 100%|██████████| 4/4 [00:00<00:00,  8.72it/s]Parse safetensors files: 100%|██████████| 4/4 [00:00<00:00,  6.74it/s]
+(MainProcess pid=1) INFO 12-28 16:24:12 [config.py:636] Inferred from consolidated*.safetensors files torch.float32 dtype.
+(MainProcess pid=1) INFO 12-28 16:24:25 [model.py:840] Resolved architecture: Mistral5ForConditionalGeneration
+(MainProcess pid=1) INFO 12-28 16:24:25 [model.py:2545] Using max model len 8192
+(MainProcess pid=1) INFO 12-28 16:24:27 [registry.py:216] Registered new attention backend: MISTRAL_SPARSE_MQA -> 
+Parse safetensors files:   0%|          | 0/4 [00:00<?, ?it/s]Parse safetensors files:  25%|██▌       | 1/4 [00:00<00:01,  2.52it/s]Parse safetensors files:  75%|███████▌  | 3/4 [00:00<00:00,  3.29it/s]Parse safetensors files: 100%|██████████| 4/4 [00:00<00:00,  4.00it/s]
+(MainProcess pid=1) INFO 12-28 16:24:31 [model.py:1102] All limits of multimodal modalities supported by the model are set to 0, running in text-only mode.
+(MainProcess pid=1) INFO 12-28 16:24:31 [model.py:1159] Disabled mm_prefix attention mode because multimodal inputs are configuration-disabled. Attention backends without mm_prefix support may now be selected.
+(MainProcess pid=1) INFO 12-28 16:24:31 [frontend_selection.py:283] Frontend selection: frontend=python mode=auto reason=mistral-tokenizer
+(APIServer pid=1) INFO 12-28 16:24:31 [startup.py:38] 
+(APIServer pid=1) INFO 12-28 16:24:31 [startup.py:38]        █     █     █▄   ▄█
+(APIServer pid=1) INFO 12-28 16:24:31 [startup.py:38]  ▄▄ ▄█ █     █     █ ▀▄▀ █  version 0.36.0rc1.dev929+g5a75d5f1a
+(APIServer pid=1) INFO 12-28 16:24:31 [startup.py:38]   █▄█▀ █     █     █     █  model   mistralai/NemoChonk-Nano-95B-A7B-Preview
+(APIServer pid=1) INFO 12-28 16:24:31 [startup.py:38]    ▀▀  ▀▀▀▀▀ ▀▀▀▀▀ ▀     ▀
+(APIServer pid=1) INFO 12-28 16:24:31 [startup.py:38] 
+(APIServer pid=1) INFO 12-28 16:24:31 [startup.py:96] non-default args: {'model_tag': 'mistralai/NemoChonk-Nano-95B-A7B-Preview', 'model': 'mistralai/NemoChonk-Nano-95B-A7B-Preview', 'tokenizer_mode': 'mistral', 'revision': '001e8a39c5a0559a4da5683056bcc5547f0a2a18', 'max_model_len': 8192, 'config_format': 'mistral', 'gpu_memory_utilization': 0.92, 'enable_prefix_caching': False, 'limit_mm_per_prompt': {'image': 0}, 'max_num_batched_tokens': 16384, 'max_num_seqs': 128}
+Parse safetensors files:   0%|          | 0/4 [00:00<?, ?it/s]Parse safetensors files:  25%|██▌       | 1/4 [00:00<00:00,  5.80it/s]Parse safetensors files:  75%|███████▌  | 3/4 [00:00<00:00,  3.07it/s]Parse safetensors files: 100%|██████████| 4/4 [00:00<00:00,  4.05it/s]
+(APIServer pid=1) INFO 12-28 16:24:32 [model.py:840] Resolved architecture: Mistral5ForConditionalGeneration
+(APIServer pid=1) INFO 12-28 16:24:32 [model.py:2545] Using max model len 8192
+(APIServer pid=1) INFO 12-28 16:24:32 [scheduler.py:430] Chunked prefill is enabled with max_num_batched_tokens=16384.
+(APIServer pid=1) INFO 12-28 16:24:32 [config.py:2201] Mistral5: FlashInfer autotuning disabled (pinned MoE tactics).
+(APIServer pid=1) INFO 12-28 16:24:32 [config.py:2217] Using fp8_ds_mla kv-cache for Mistral5 DSA
+Traceback (most recent call last):
+  File "/usr/local/bin/vllm", line 10, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/usr/local/lib/python3.14/dist-packages/vllm/entrypoints/cli/main.py", line 117, in main
+    args.dispatch_function(args)
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/usr/local/lib/python3.14/dist-packages/vllm/entrypoints/cli/serve.py", line 184, in cmd
+    uvloop.run(run_server(args))
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.14/dist-packages/uvloop/__init__.py", line 93, in run
+    return __asyncio.run(
+           ~~~~~~~~~~~~~^
+        wrapper(),
+        ^^^^^^^^^^
+    ...<2 lines>...
+        **run_kwargs
+        ^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.14/asyncio/runners.py", line 205, in run
+    return runner.run(main)
+           ~~~~~~~~~~^^^^^^
+  File "/usr/lib/python3.14/asyncio/runners.py", line 128, in run
+    return self._loop.run_until_complete(task)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "uvloop/loop.pyx", line 1514, in uvloop.loop.Loop.run_until_complete
+  File "/usr/local/lib/python3.14/dist-packages/uvloop/__init__.py", line 48, in wrapper
+    return await main
+           ^^^^^^^^^^
+  File "/usr/local/lib/python3.14/dist-packages/vllm/entrypoints/launchers/api_server/entry.py", line 176, in run_server
+    await run_server_worker(listen_address, sock, args, **uvicorn_kwargs)
+  File "/usr/local/lib/python3.14/dist-packages/vllm/entrypoints/launchers/api_server/entry.py", line 190, in run_server_worker
+    async with build_async_engine_client(
+               ~~~~~~~~~~~~~~~~~~~~~~~~~^
+        args,
+        ^^^^^
+        client_config=client_config,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ) as engine_client:
+    ^
+  File "/usr/lib/python3.14/contextlib.py", line 214, in __aenter__
+    return await anext(self.gen)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.14/dist-packages/vllm/entrypoints/launchers/api_server/entry.py", line 60, in build_async_engine_client
+    async with build_async_engine_client_from_engine_args(
+               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        engine_args,
+        ^^^^^^^^^^^^
+        usage_context=usage_context,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        client_config=client_config,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ) as engine:
+    ^
+  File "/usr/lib/python3.14/contextlib.py", line 214, in __aenter__
+    return await anext(self.gen)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.14/dist-packages/vllm/entrypoints/launchers/api_server/entry.py", line 82, in build_async_engine_client_from_engine_args
+    vllm_config = engine_args.create_engine_config(usage_context=usage_context)
+  File "/usr/local/lib/python3.14/dist-packages/vllm/engine/arg_utils.py", line 3112, in create_engine_config
+    config = VllmConfig(
+        model_config=model_config,
+    ...<32 lines>...
+        shutdown_timeout=self.shutdown_timeout,
+    )
+  File "/usr/local/lib/python3.14/dist-packages/pydantic/_internal/_dataclasses.py", line 121, in __init__
+    s.__pydantic_validator__.validate_python(ArgsKwargs(args, kwargs), self_instance=s)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+pydantic_core._pydantic_core.ValidationError: 1 validation error for VllmConfig
+  Value error, The quantization method mistral5 is not supported for the current GPU. Minimum capability: 90. Current capability: 80. [type=value_error, input_value=ArgsKwargs((), {'model_co... 'shutdown_timeout': 0}), input_type=ArgsKwargs]
+    For further information visit https://errors.pydantic.dev/2.14/v/value_error
