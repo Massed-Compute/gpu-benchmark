@@ -15,6 +15,7 @@ This repository covers benchmarking LLM inference speeds on different GPUs, incl
 
 ### Newest
 
+- [Muse Glimmer 1.5 30B (RTX PRO 4500 NVFP4 / A100 BF16 / Blackwell)](./muse-glimmer-1.5-30b/muse-glimmer-1.5-30b.md)
 - [gpt-oss-120b (A100)](./gpt-oss-120b/gpt-oss-120b.md)
 - [Ornith-1.5-9B (A6000)](./ornith-1.5-9b/ornith-1.5-9b.md)
 - [Arete 27B](./arete-27b/arete-27b.md)
