@@ -1,0 +1,53 @@
+# gitleaks config: default credential rules plus public IP addresses.
+# This repo is public. Benchmark logs and notes must not leak fleet or customer IPs.
+# Fixtures: tests/gitleaks/positive.txt (must all be found) and negative.txt (must be clean).
+
+[extend]
+useDefault = true
+
+[allowlist]
+description = "The positive fixture holds public IPs on purpose. CI scans it through stdin, where no path applies."
+paths = ['''^tests/gitleaks/positive\.txt$''']
+
+[[rules]]
+id = "public-ipv4"
+description = "Public IPv4 address"
+# Group 1 is the address. The optional prefix captures version context
+# ("==", ">=", or a CUDA/cuDNN/driver package name) so the allowlist can drop
+# version strings like nvidia-cufft==12.2.0.46 that look like an IP.
+regex = '''(?i)(?:[=<>~!]=\s*v?|(?:cuda|cudnn|cublas|cufft|cufile|curand|cusolver|cusparse|cupti|nvrtc|nccl|nvjitlink|nvtx|nvshmem|tensorrt|driver|version)[a-z0-9_.+-]*?[\s:=_-]+v?|\b)((?:(?:25[0-5]|2[0-4]\d|1\d\d|[1-9]?\d)\.){3}(?:25[0-5]|2[0-4]\d|1\d\d|[1-9]?\d))\b'''
+secretGroup = 1
+tags = ["ip", "network"]
+
+[rules.allowlist]
+description = "Version strings and non-public ranges"
+regexTarget = "match"
+regexes = [
+  # The match starts with a letter or comparator only when the version prefix matched.
+  '''^[^0-9]''',
+  '''^(?:0|10|127)\.''',                         # this-network, RFC 1918 10/8, loopback
+  '''^100\.(?:6[4-9]|[7-9]\d|1[01]\d|12[0-7])\.''',  # shared address space 100.64/10
+  '''^169\.254\.''',                             # link-local
+  '''^172\.(?:1[6-9]|2\d|3[01])\.''',            # RFC 1918 172.16/12
+  '''^192\.168\.''',                             # RFC 1918 192.168/16
+  '''^192\.0\.2\.''',                            # TEST-NET-1
+  '''^198\.51\.100\.''',                         # TEST-NET-2
+  '''^203\.0\.113\.''',                          # TEST-NET-3
+  '''^(?:22[4-9]|2[3-5]\d)\.''',                 # multicast, reserved, netmasks, broadcast
+]
+
+[[rules]]
+id = "public-ipv6"
+description = "Public IPv6 address (global unicast 2000::/3)"
+# Loopback (::1), link-local (fe80::/10) and unique-local (fc00::/7) never match
+# because global unicast starts with 2 or 3.
+regex = '''(?i)\b([23][0-9a-f]{3}(?::[0-9a-f]{0,4}){2,7})\b'''
+secretGroup = 1
+tags = ["ip", "network"]
+
+[rules.allowlist]
+description = "IPv6 documentation range"
+regexTarget = "match"
+regexes = [
+  '''(?i)^2001:0?db8:''',                        # 2001:db8::/32
+]

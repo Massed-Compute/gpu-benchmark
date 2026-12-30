@@ -1,0 +1,40 @@
+# Nothing in this file may produce a finding.
+# Private, loopback, link-local, shared and documentation ranges.
+10.0.0.5
+172.16.4.20
+172.31.255.1
+192.168.1.10
+127.0.0.1
+0.0.0.0
+169.254.169.254
+100.64.0.1
+192.0.2.10
+198.51.100.7
+203.0.113.42
+255.255.255.0
+224.0.0.251
+::1
+fe80::1ff:fe23:4567:890a
+fd00::1
+2001:db8::1
+2001:0db8:85a3::8a2e:370:7334
+# Version strings from committed benchmark logs (results/raw/**).
++ nvidia-cufft==12.2.0.46
++ nvidia-cufile==1.17.1.22
++ nvidia-cublas==13.4.0.1
++ nvidia-cudnn-cu13==9.24.0.43
++ nvidia-cudnn-cu12==9.10.2.21
++ nvidia-cusolver-cu12==11.7.1.2
++ openimageio==3.1.17.0
++ opencv-python==5.0.0.93
+# Other common CUDA, cuDNN and driver version formats.
+nvidia-cublas-cu12    12.6.4.1
+Downloading nvidia_cudnn_cu12-9.1.0.70-py3-none-manylinux2014_x86_64.whl
+libcudnn9-cuda-12 9.1.0.70-1
+cuDNN version: 9.1.0.70
+CUDA Version 12.2.0.46
+tensorrt>=10.0.1.6
+Driver Version: 535.104.05     CUDA Version: 12.2
+NVIDIA-SMI 535.104.05
+# Timestamps are not IPv6.
+INFO 10-06 18:49:16 [model_runner.py:1234]
