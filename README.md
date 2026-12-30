@@ -1,6 +1,6 @@
 # GPU Benchmark
 
-This repository contains benchmark data and documentation for evaluating the inference speeds of various large language models (LLMs) on different GPUs.
+This repository contains GPU benchmarks for large language model inference and fine-tuning.
 
 ![Datacenter](./shared-images/datacenter.jpg)
 
@@ -11,10 +11,12 @@ Massed Compute offers scalable GPU cloud for AI research, VFX, data science, and
 
 ## Benchmarking Overview
 
-This repository covers benchmarking LLM inference speeds on different GPUs, including:
+Browse measured throughput, latency, memory use and cost by model and GPU configuration.
 
 ### Newest
 
+- [Qwen3-235B-A22B BF16 inference (8× A100 SXM4)](./a100-sxm4/a100-sxm4.md)
+- [DeepSeek-R1-Distill-Llama-70B LoRA training (8× A100 SXM4)](./a100-sxm4/lora-70b.md)
 - [Muse Glimmer 1.5 30B (RTX PRO 4500 NVFP4 / A100 BF16 / Blackwell)](./muse-glimmer-1.5-30b/muse-glimmer-1.5-30b.md)
 - [gpt-oss-120b (A100)](./gpt-oss-120b/gpt-oss-120b.md)
 - [Ornith-1.5-9B (A6000)](./ornith-1.5-9b/ornith-1.5-9b.md)
@@ -65,6 +67,7 @@ This repository covers benchmarking LLM inference speeds on different GPUs, incl
 
 ### DeepSeek
 
+- [DeepSeek-R1-Distill-Llama-70B LoRA training (8× A100 SXM4)](./a100-sxm4/lora-70b.md)
 - [DeepSeek V4.1 Flash](./deepseek-v4.1-flash/deepseek-v4.1-flash.md)
 - [DeepSeek R1 Distill Llama 8B](./deepseek-r1-distill-llama-8b/deepseek-r1-distill-llama-8b.md)
 - [DeepSeek R1 Distill Qwen 32B](./deepseek-r1-distill-qwen-32b/deepseek-r1-distill-qwen-32b.md)
@@ -73,6 +76,7 @@ This repository covers benchmarking LLM inference speeds on different GPUs, incl
 
 ### Qwen
 
+- [Qwen3-235B-A22B BF16 inference (8× A100 SXM4)](./a100-sxm4/a100-sxm4.md)
 - [Qwen3-235B-A22B-FP8 (4× Blackwell)](./qwen3-235b-a22b-fp8/qwen3-235b-a22b-fp8.md)
 - [Qwen2.5 7B Instruct](./qwen2-5-7b-instruct/qwen2-5-7b-instruct.md)
 - [Qwen3 32B](./qwen3-32b/qwen3-32b.md)

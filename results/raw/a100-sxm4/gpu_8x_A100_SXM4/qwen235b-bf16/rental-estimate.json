@@ -1,0 +1,9 @@
+{
+  "sku": "gpu_8x_A100_SXM4",
+  "currency": "USD",
+  "hourly_list_rate": 11.36,
+  "created_utc": "2026-12-30T14:47:02Z",
+  "termination_observed_by_utc": "2026-12-30T15:32:53Z",
+  "estimated_upper_elapsed_seconds": 2751,
+  "basis": "Creation through observed termination, including downloads, serving and evidence collection. Actual invoice and billing granularity not verified."
+}
